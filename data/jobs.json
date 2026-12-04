@@ -1,24 +1,76 @@
 {
-  "updated_at": "2026-12-03T02:56:11.204Z",
-  "count": 51,
+  "updated_at": "2026-12-04T04:42:38.914Z",
+  "count": 44,
   "sources": {
     "manual": 5,
-    "greenhouse": 14,
+    "greenhouse": 13,
     "lever": 0,
-    "adzuna": 70
+    "adzuna": 71
   },
   "jobs": [
     {
-      "id": "adzuna-5987032198",
-      "title": "Accounting & Reporting Analyst-Intercompany",
-      "company": "ABB",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/land/ad/5987032198?se=DnjuEMXu8RGXsqKoX1vctA&utm_medium=api&utm_source=3e209453&v=A500C528605BACBA63DDD78BE9C535970901B436",
-      "source": "Adzuna",
+      "id": "greenhouse-okta-7626222",
+      "title": "AP & Expenses Projects Analyst",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
+      "source": "Greenhouse",
       "tags": [
         "analyst"
       ],
-      "posted_at": "2026-12-03T07:05:10Z"
+      "posted_at": "2026-12-03T23:11:46-05:00"
+    },
+    {
+      "id": "adzuna-5988299931",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5988299931?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-03T22:33:51Z"
+    },
+    {
+      "id": "adzuna-5988296278",
+      "title": "Associate Data Analyst",
+      "company": "Levi Strauss",
+      "location": "Bangalore, Karnataka",
+      "apply_url": "https://www.adzuna.in/details/5988296278?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-03T22:30:11Z"
+    },
+    {
+      "id": "adzuna-5988262645",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5988262645?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-03T22:08:39Z"
+    },
+    {
+      "id": "adzuna-5987458926",
+      "title": "Associate Purchasing Analyst",
+      "company": "Caterpillar, .",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5987458926?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-03T12:41:01Z"
     },
     {
       "id": "adzuna-5986481814",
@@ -122,18 +174,6 @@
       "posted_at": "2026-11-27T09:35:50Z"
     },
     {
-      "id": "greenhouse-okta-7626222",
-      "title": "AP & Expenses Projects Analyst",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-11-26T03:01:43-05:00"
-    },
-    {
       "id": "adzuna-5978650662",
       "title": "Associate Analyst, Delivery Strategy Services",
       "company": "Invesco",
@@ -207,6 +247,19 @@
         "analyst"
       ],
       "posted_at": "2026-11-22T22:37:21Z"
+    },
+    {
+      "id": "adzuna-5975006965",
+      "title": "Associate Analyst - TAX - National - TAX - Indirect Tax - Core - Mumbai",
+      "company": "EY",
+      "location": "Mumbai, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5975006965?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-22T18:19:05Z"
     },
     {
       "id": "adzuna-5974331070",
@@ -320,18 +373,6 @@
       "posted_at": "2026-11-19T12:09:58-05:00"
     },
     {
-      "id": "greenhouse-stripe-7962437",
-      "title": "Social Media, Customer Support Associate",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=7962437",
-      "source": "Greenhouse",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-11-19T12:09:55-05:00"
-    },
-    {
       "id": "adzuna-5970549105",
       "title": "IN-Intern/Trainee",
       "company": "PricewaterhouseCoopers",
@@ -346,7 +387,7 @@
     },
     {
       "id": "adzuna-5970535837",
-      "title": "Sales Compensation Tableau Associate Analyst",
+      "title": "Sales Compensation Associate Analyst",
       "company": "Salesforce",
       "location": "Hyderabad, Telangana",
       "apply_url": "https://www.adzuna.in/details/5970535837?utm_medium=api&utm_source=3e209453",
@@ -357,19 +398,6 @@
         "sales"
       ],
       "posted_at": "2026-11-18T22:15:50Z"
-    },
-    {
-      "id": "adzuna-5967001803",
-      "title": "Associate Analyst - UGC",
-      "company": "Lowe's Home Centers",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5967001803?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-15T22:10:51Z"
     },
     {
       "id": "adzuna-5965393433",
@@ -398,6 +426,19 @@
       "posted_at": "2026-11-12T12:29:53Z"
     },
     {
+      "id": "adzuna-5959117783",
+      "title": "Associate Analyst - TAX - AMI - TAX - Indirect Tax - Core - Kolkata",
+      "company": "EY",
+      "location": "Kolkata, West Bengal",
+      "apply_url": "https://www.adzuna.in/details/5959117783?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-09T18:22:30Z"
+    },
+    {
       "id": "adzuna-5958898698",
       "title": "Associate Analyst.FIN.Controllership.Payables",
       "company": "Eaton",
@@ -409,19 +450,6 @@
         "analyst"
       ],
       "posted_at": "2026-11-09T12:43:09Z"
-    },
-    {
-      "id": "adzuna-5955407271",
-      "title": "Associate Analyst - Contact Center Reporting & Administration",
-      "company": "United Airlines",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5955407271?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-06T13:44:11Z"
     },
     {
       "id": "adzuna-5952307602",
@@ -448,19 +476,6 @@
         "consulting"
       ],
       "posted_at": "2026-11-02T21:19:19Z"
-    },
-    {
-      "id": "adzuna-5949488729",
-      "title": "IND-Associate Analyst Supply Chain",
-      "company": "Lowe's Home Centers",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5949488729?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-01T21:26:36Z"
     },
     {
       "id": "adzuna-5945165165",
@@ -547,110 +562,6 @@
         "sales"
       ],
       "posted_at": "2026-10-09T17:57:04Z"
-    },
-    {
-      "id": "adzuna-5910924699",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924699?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:41Z"
-    },
-    {
-      "id": "adzuna-5910924700",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924700?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:41Z"
-    },
-    {
-      "id": "adzuna-5910924703",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924703?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:41Z"
-    },
-    {
-      "id": "adzuna-5910924707",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924707?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:41Z"
-    },
-    {
-      "id": "adzuna-5910924693",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924693?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:41Z"
-    },
-    {
-      "id": "adzuna-5910924561",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924561?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:40Z"
-    },
-    {
-      "id": "adzuna-5910924580",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Hyderabad, Telangana",
-      "apply_url": "https://www.adzuna.in/details/5910924580?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:40Z"
-    },
-    {
-      "id": "adzuna-5910924564",
-      "title": "Associate Business Analyst",
-      "company": "Infosys",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5910924564?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-04T08:09:40Z"
     }
   ]
 }
