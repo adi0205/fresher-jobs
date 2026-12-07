@@ -1,51 +1,37 @@
 {
-  "updated_at": "2026-12-06T12:25:00.715Z",
-  "count": 46,
+  "updated_at": "2026-12-07T14:01:18.005Z",
+  "count": 45,
   "sources": {
     "manual": 5,
-    "greenhouse": 12,
+    "greenhouse": 13,
     "lever": 0,
-    "adzuna": 74
+    "adzuna": 72
   },
   "jobs": [
     {
-      "id": "adzuna-5992086543",
-      "title": "Associate Analyst -Graphic designer",
-      "company": "Eaton",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5992086543?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
+      "id": "greenhouse-stripe-8352485",
+      "title": "Operations Associate, Financial Crimes (AML Investigations)",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8352485",
+      "source": "Greenhouse",
       "tags": [
-        "associate",
-        "analyst"
+        "associate"
       ],
-      "posted_at": "2026-12-06T12:42:38Z"
+      "posted_at": "2026-12-07T00:56:25-05:00"
     },
     {
-      "id": "adzuna-5991339837",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5991339837?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
+      "id": "greenhouse-stripe-8130876",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "location": "Bangalore",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8130876",
+      "source": "Greenhouse",
       "tags": [
-        "trainee",
-        "intern"
+        "graduate",
+        "engineering"
       ],
-      "posted_at": "2026-12-05T22:26:07Z"
-    },
-    {
-      "id": "adzuna-5991327872",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5991327872?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-05T22:17:51Z"
+      "posted_at": "2026-12-06T13:56:36-05:00"
     },
     {
       "id": "adzuna-5991327822",
@@ -61,19 +47,6 @@
       "posted_at": "2026-12-05T22:17:49Z"
     },
     {
-      "id": "adzuna-5991324243",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5991324243?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-05T22:15:18Z"
-    },
-    {
       "id": "adzuna-5989793397",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
@@ -85,19 +58,6 @@
         "intern"
       ],
       "posted_at": "2026-12-04T22:14:36Z"
-    },
-    {
-      "id": "adzuna-5989792664",
-      "title": "Associate Data Analyst",
-      "company": "Gartner",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5989792664?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-04T22:14:09Z"
     },
     {
       "id": "greenhouse-okta-7626222",
@@ -253,19 +213,6 @@
       "posted_at": "2026-12-01T22:51:18Z"
     },
     {
-      "id": "greenhouse-coursera-6271730004",
-      "title": "Sales Operations Analyst",
-      "company": "Coursera",
-      "location": "India",
-      "apply_url": "https://job-boards.greenhouse.io/coursera/jobs/6271730004",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst",
-        "sales"
-      ],
-      "posted_at": "2026-11-30T08:21:05-05:00"
-    },
-    {
       "id": "greenhouse-stripe-8076652",
       "title": "Fraud Operations Associate (Mandarin Speaking)",
       "company": "Stripe",
@@ -364,6 +311,32 @@
         "analyst"
       ],
       "posted_at": "2026-11-23T05:24:23-05:00"
+    },
+    {
+      "id": "adzuna-5975266717",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5975266717?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-22T22:37:21Z"
+    },
+    {
+      "id": "adzuna-5975006965",
+      "title": "Associate Analyst - TAX - National - TAX - Indirect Tax - Core - Mumbai",
+      "company": "EY",
+      "location": "Mumbai, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5975006965?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-22T18:19:05Z"
     },
     {
       "id": "adzuna-5971865515",
@@ -493,6 +466,19 @@
       "posted_at": "2026-11-12T12:29:53Z"
     },
     {
+      "id": "adzuna-5959117783",
+      "title": "Associate Analyst - TAX - AMI - TAX - Indirect Tax - Core - Kolkata",
+      "company": "EY",
+      "location": "Kolkata, West Bengal",
+      "apply_url": "https://www.adzuna.in/details/5959117783?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-09T18:22:30Z"
+    },
+    {
       "id": "adzuna-5958898698",
       "title": "Associate Analyst.FIN.Controllership.Payables",
       "company": "Eaton",
@@ -555,6 +541,32 @@
       "posted_at": "2026-10-24T07:53:36Z"
     },
     {
+      "id": "adzuna-5930891596",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5930891596?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-10-16T21:54:38Z"
+    },
+    {
+      "id": "adzuna-5930850739",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM - operate",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5930850739?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-10-16T21:40:58Z"
+    },
+    {
       "id": "adzuna-5930838549",
       "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM - operate",
       "company": "PricewaterhouseCoopers",
@@ -566,30 +578,6 @@
         "analyst"
       ],
       "posted_at": "2026-10-16T21:33:20Z"
-    },
-    {
-      "id": "adzuna-5923232274",
-      "title": "Business Development Executive",
-      "company": "Square Yards",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5923232274?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "sales"
-      ],
-      "posted_at": "2026-10-11T16:47:58Z"
-    },
-    {
-      "id": "adzuna-5920569497",
-      "title": "Sales Executive",
-      "company": "axis bank",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5920569497?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "sales"
-      ],
-      "posted_at": "2026-10-09T17:57:04Z"
     }
   ]
 }
