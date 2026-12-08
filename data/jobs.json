@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:01:18.005Z",
+  "updated_at": "2026-12-08T14:47:57.737Z",
   "count": 45,
   "sources": {
     "manual": 5,
@@ -8,6 +8,43 @@
     "adzuna": 72
   },
   "jobs": [
+    {
+      "id": "greenhouse-okta-7626222",
+      "title": "AP & Expenses Projects Analyst",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
+      "source": "Greenhouse",
+      "tags": [
+        "analyst"
+      ],
+      "posted_at": "2026-12-08T09:10:23-05:00"
+    },
+    {
+      "id": "adzuna-5994074700",
+      "title": "Associate Analyst, CBS HR Operations",
+      "company": "Colgate-Palmolive Company",
+      "location": "Mumbai, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5994074700?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-08T09:40:35Z"
+    },
+    {
+      "id": "greenhouse-airbnb-8440594",
+      "title": "Operations Analyst",
+      "company": "Airbnb",
+      "location": "Gurugram, India",
+      "apply_url": "https://careers.airbnb.com/positions/8440594?gh_jid=8440594",
+      "source": "Greenhouse",
+      "tags": [
+        "analyst"
+      ],
+      "posted_at": "2026-12-08T02:24:58-05:00"
+    },
     {
       "id": "greenhouse-stripe-8352485",
       "title": "Operations Associate, Financial Crimes (AML Investigations)",
@@ -60,18 +97,6 @@
       "posted_at": "2026-12-04T22:14:36Z"
     },
     {
-      "id": "greenhouse-okta-7626222",
-      "title": "AP & Expenses Projects Analyst",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-12-04T11:59:27-05:00"
-    },
-    {
       "id": "adzuna-5989224194",
       "title": "Associate Collections Analyst",
       "company": "NTT America, .",
@@ -83,31 +108,6 @@
         "analyst"
       ],
       "posted_at": "2026-12-04T12:43:34Z"
-    },
-    {
-      "id": "adzuna-5989222520",
-      "title": "Associate Product Analyst",
-      "company": "Eaton",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5989222520?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-04T12:42:09Z"
-    },
-    {
-      "id": "greenhouse-stripe-8420283",
-      "title": "Consumer Operations Associate ",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8420283",
-      "source": "Greenhouse",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-12-04T02:13:25-05:00"
     },
     {
       "id": "adzuna-5988299931",
@@ -326,19 +326,6 @@
       "posted_at": "2026-11-22T22:37:21Z"
     },
     {
-      "id": "adzuna-5975006965",
-      "title": "Associate Analyst - TAX - National - TAX - Indirect Tax - Core - Mumbai",
-      "company": "EY",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5975006965?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-22T18:19:05Z"
-    },
-    {
       "id": "adzuna-5971865515",
       "title": "Associate Financial Analyst",
       "company": "Maersk",
@@ -466,19 +453,6 @@
       "posted_at": "2026-11-12T12:29:53Z"
     },
     {
-      "id": "adzuna-5959117783",
-      "title": "Associate Analyst - TAX - AMI - TAX - Indirect Tax - Core - Kolkata",
-      "company": "EY",
-      "location": "Kolkata, West Bengal",
-      "apply_url": "https://www.adzuna.in/details/5959117783?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-09T18:22:30Z"
-    },
-    {
       "id": "adzuna-5958898698",
       "title": "Associate Analyst.FIN.Controllership.Payables",
       "company": "Eaton",
@@ -578,6 +552,30 @@
         "analyst"
       ],
       "posted_at": "2026-10-16T21:33:20Z"
+    },
+    {
+      "id": "adzuna-5923232274",
+      "title": "Business Development Executive",
+      "company": "Square Yards",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5923232274?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "sales"
+      ],
+      "posted_at": "2026-10-11T16:47:58Z"
+    },
+    {
+      "id": "adzuna-5920569497",
+      "title": "Sales Executive",
+      "company": "axis bank",
+      "location": "Bangalore, Karnataka",
+      "apply_url": "https://www.adzuna.in/details/5920569497?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "sales"
+      ],
+      "posted_at": "2026-10-09T17:57:04Z"
     }
   ]
 }
