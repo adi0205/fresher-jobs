@@ -1,13 +1,138 @@
 {
-  "updated_at": "2026-12-09T17:12:33.809Z",
-  "count": 52,
+  "updated_at": "2026-12-10T18:45:48.980Z",
+  "count": 58,
   "sources": {
     "manual": 5,
-    "greenhouse": 14,
+    "greenhouse": 15,
     "lever": 0,
-    "adzuna": 79
+    "adzuna": 84
   },
   "jobs": [
+    {
+      "id": "adzuna-5998154162",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5998154162?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:34:07Z"
+    },
+    {
+      "id": "adzuna-5998127233",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5998127233?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:24:38Z"
+    },
+    {
+      "id": "adzuna-5998124091",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5998124091?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:23:53Z"
+    },
+    {
+      "id": "adzuna-5998117181",
+      "title": "Associate Business Analyst",
+      "company": "Razorpay",
+      "location": "Bangalore, Karnataka",
+      "apply_url": "https://www.adzuna.in/details/5998117181?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-10T22:21:19Z"
+    },
+    {
+      "id": "adzuna-5998116755",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5998116755?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:21:04Z"
+    },
+    {
+      "id": "adzuna-5998058934",
+      "title": "Financial Planning Associate Analyst- HIH- Evernorth",
+      "company": "Cigna Group",
+      "location": "Hyderabad, Telangana",
+      "apply_url": "https://www.adzuna.in/details/5998058934?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-10T22:09:02Z"
+    },
+    {
+      "id": "greenhouse-stripe-8447237",
+      "title": "People Support Associate (Talent Mobility)",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8447237",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-10T01:33:07-05:00"
+    },
+    {
+      "id": "greenhouse-stripe-8447243",
+      "title": "People Support Associate (Recruitment Coordination)",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8447243",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-10T01:29:37-05:00"
+    },
+    {
+      "id": "greenhouse-stripe-8447255",
+      "title": "People Support Associate (Core Ops)",
+      "company": "Stripe",
+      "location": "Bangalore",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8447255",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-10T00:55:36-05:00"
+    },
+    {
+      "id": "adzuna-5996271914",
+      "title": "IN_Intern/ Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5996271914?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-09T22:34:00Z"
+    },
     {
       "id": "adzuna-5996271304",
       "title": "IN_Intern/Trainee",
@@ -22,6 +147,19 @@
       "posted_at": "2026-12-09T22:33:03Z"
     },
     {
+      "id": "adzuna-5996269889",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5996269889?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-09T22:30:51Z"
+    },
+    {
       "id": "adzuna-5996268091",
       "title": "Financial Analysis Associate Analyst- HIH- Evernorth",
       "company": "Cigna Group",
@@ -33,19 +171,6 @@
         "analyst"
       ],
       "posted_at": "2026-12-09T22:28:04Z"
-    },
-    {
-      "id": "adzuna-5996267486",
-      "title": "Associate Data Analyst",
-      "company": "Gartner",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5996267486?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-09T22:27:10Z"
     },
     {
       "id": "adzuna-5996260102",
@@ -98,31 +223,6 @@
       "posted_at": "2026-12-09T12:46:32Z"
     },
     {
-      "id": "greenhouse-coursera-6271730004",
-      "title": "Sales Operations Analyst",
-      "company": "Coursera",
-      "location": "India",
-      "apply_url": "https://job-boards.greenhouse.io/coursera/jobs/6271730004",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst",
-        "sales"
-      ],
-      "posted_at": "2026-12-09T06:00:17-05:00"
-    },
-    {
-      "id": "greenhouse-airbnb-8440594",
-      "title": "Operations Analyst",
-      "company": "Airbnb",
-      "location": "Gurugram, India",
-      "apply_url": "https://careers.airbnb.com/positions/8440594?gh_jid=8440594",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-12-09T01:50:13-05:00"
-    },
-    {
       "id": "adzuna-5994802867",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -172,32 +272,6 @@
       "posted_at": "2026-12-08T12:13:40-05:00"
     },
     {
-      "id": "adzuna-5994451509",
-      "title": "Associate Bus Systems Analyst",
-      "company": "Moody's",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/land/ad/5994451509?se=Km3MtvPz8RGlIsxci8HGXA&utm_medium=api&utm_source=3e209453&v=D48060751A443311E2AE6A6642B4A0F5498436DB",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-08T17:01:39Z"
-    },
-    {
-      "id": "adzuna-5994074700",
-      "title": "Associate Analyst, CBS HR Operations",
-      "company": "Colgate-Palmolive Company",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5994074700?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-08T09:40:35Z"
-    },
-    {
       "id": "greenhouse-stripe-8352485",
       "title": "Operations Associate, Financial Crimes (AML Investigations)",
       "company": "Stripe",
@@ -223,19 +297,6 @@
       "posted_at": "2026-12-06T13:56:36-05:00"
     },
     {
-      "id": "adzuna-5991327822",
-      "title": "Associate Analyst - Transportation",
-      "company": "Lowe's Home Centers",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5991327822?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-05T22:17:49Z"
-    },
-    {
       "id": "adzuna-5989793397",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
@@ -249,17 +310,17 @@
       "posted_at": "2026-12-04T22:14:36Z"
     },
     {
-      "id": "adzuna-5989224194",
-      "title": "Associate Collections Analyst",
-      "company": "NTT America, .",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5989224194?utm_medium=api&utm_source=3e209453",
+      "id": "adzuna-5989222520",
+      "title": "Associate Product Analyst",
+      "company": "Eaton",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5989222520?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "associate",
         "analyst"
       ],
-      "posted_at": "2026-12-04T12:43:34Z"
+      "posted_at": "2026-12-04T12:42:09Z"
     },
     {
       "id": "adzuna-5988299931",
@@ -437,6 +498,19 @@
         "analyst"
       ],
       "posted_at": "2026-11-23T05:24:23-05:00"
+    },
+    {
+      "id": "adzuna-5975266717",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5975266717?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-22T22:37:21Z"
     },
     {
       "id": "adzuna-5971865515",
@@ -628,6 +702,19 @@
       "posted_at": "2026-10-24T07:53:36Z"
     },
     {
+      "id": "adzuna-5930891596",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5930891596?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-10-16T21:54:38Z"
+    },
+    {
       "id": "adzuna-5930850739",
       "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM - operate",
       "company": "PricewaterhouseCoopers",
@@ -652,18 +739,6 @@
         "analyst"
       ],
       "posted_at": "2026-10-16T21:33:20Z"
-    },
-    {
-      "id": "adzuna-5923232274",
-      "title": "Business Development Executive",
-      "company": "Square Yards",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5923232274?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "sales"
-      ],
-      "posted_at": "2026-10-11T16:47:58Z"
     }
   ]
 }
