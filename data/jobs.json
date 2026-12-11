@@ -1,62 +1,152 @@
 {
-  "updated_at": "2026-12-10T18:45:48.980Z",
-  "count": 58,
+  "updated_at": "2026-12-11T19:58:57.605Z",
+  "count": 56,
   "sources": {
     "manual": 5,
     "greenhouse": 15,
     "lever": 0,
-    "adzuna": 84
+    "adzuna": 81
   },
   "jobs": [
     {
-      "id": "adzuna-5998154162",
+      "id": "adzuna-5999938700",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5998154162?utm_medium=api&utm_source=3e209453",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5999938700?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "trainee",
         "intern"
       ],
-      "posted_at": "2026-12-10T22:34:07Z"
+      "posted_at": "2026-12-11T22:29:49Z"
     },
     {
-      "id": "adzuna-5998127233",
-      "title": "In_Intern",
+      "id": "adzuna-5999925585",
+      "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
       "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5998127233?utm_medium=api&utm_source=3e209453",
+      "apply_url": "https://www.adzuna.in/details/5999925585?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
+        "trainee",
         "intern"
       ],
-      "posted_at": "2026-12-10T22:24:38Z"
+      "posted_at": "2026-12-11T22:22:48Z"
     },
     {
-      "id": "adzuna-5998124091",
-      "title": "In_Intern",
+      "id": "adzuna-5999924158",
+      "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5998124091?utm_medium=api&utm_source=3e209453",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5999924158?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
+        "trainee",
         "intern"
       ],
-      "posted_at": "2026-12-10T22:23:53Z"
+      "posted_at": "2026-12-11T22:22:30Z"
     },
     {
-      "id": "adzuna-5998117181",
-      "title": "Associate Business Analyst",
-      "company": "Razorpay",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5998117181?utm_medium=api&utm_source=3e209453",
+      "id": "adzuna-5999917349",
+      "title": "Associate Data Analyst",
+      "company": "Gartner",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5999917349?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "associate",
         "analyst"
       ],
-      "posted_at": "2026-12-10T22:21:19Z"
+      "posted_at": "2026-12-11T22:20:20Z"
+    },
+    {
+      "id": "adzuna-5999906049",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5999906049?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-11T22:15:30Z"
+    },
+    {
+      "id": "adzuna-5999905493",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5999905493?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-11T22:15:17Z"
+    },
+    {
+      "id": "adzuna-5999901196",
+      "title": "Associate Analyst– OTC Operations",
+      "company": "Levi Strauss",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5999901196?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-11T22:13:01Z"
+    },
+    {
+      "id": "greenhouse-okta-7626222",
+      "title": "AP & Expenses Projects Analyst",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
+      "source": "Greenhouse",
+      "tags": [
+        "analyst"
+      ],
+      "posted_at": "2026-12-11T12:37:26-05:00"
+    },
+    {
+      "id": "greenhouse-stripe-8364868",
+      "title": "Finance and Strategy Data Analyst",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8364868",
+      "source": "Greenhouse",
+      "tags": [
+        "analyst",
+        "data"
+      ],
+      "posted_at": "2026-12-11T02:05:49-05:00"
+    },
+    {
+      "id": "adzuna-5998142991",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5998142991?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:29:49Z"
+    },
+    {
+      "id": "adzuna-5998125919",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5998125919?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-10T22:24:22Z"
     },
     {
       "id": "adzuna-5998116755",
@@ -70,19 +160,6 @@
         "intern"
       ],
       "posted_at": "2026-12-10T22:21:04Z"
-    },
-    {
-      "id": "adzuna-5998058934",
-      "title": "Financial Planning Associate Analyst- HIH- Evernorth",
-      "company": "Cigna Group",
-      "location": "Hyderabad, Telangana",
-      "apply_url": "https://www.adzuna.in/details/5998058934?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-10T22:09:02Z"
     },
     {
       "id": "greenhouse-stripe-8447237",
@@ -134,45 +211,6 @@
       "posted_at": "2026-12-09T22:34:00Z"
     },
     {
-      "id": "adzuna-5996271304",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5996271304?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-09T22:33:03Z"
-    },
-    {
-      "id": "adzuna-5996269889",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5996269889?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-09T22:30:51Z"
-    },
-    {
-      "id": "adzuna-5996268091",
-      "title": "Financial Analysis Associate Analyst- HIH- Evernorth",
-      "company": "Cigna Group",
-      "location": "Hyderabad, Telangana",
-      "apply_url": "https://www.adzuna.in/details/5996268091?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-09T22:28:04Z"
-    },
-    {
       "id": "adzuna-5996260102",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -185,19 +223,6 @@
       "posted_at": "2026-12-09T22:20:08Z"
     },
     {
-      "id": "adzuna-5996259984",
-      "title": "Associate / Analyst - Brand Analytics",
-      "company": "AstraZeneca",
-      "location": "Chennai, Tamil Nadu",
-      "apply_url": "https://www.adzuna.in/details/5996259984?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-09T22:20:02Z"
-    },
-    {
       "id": "adzuna-5995668834",
       "title": "Claims Representative Associate",
       "company": "UnitedHealth Group",
@@ -208,19 +233,6 @@
         "associate"
       ],
       "posted_at": "2026-12-09T12:46:53Z"
-    },
-    {
-      "id": "adzuna-5995668602",
-      "title": "Associate Analyst, CBS HR Operations",
-      "company": "Colgate-Palmolive",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5995668602?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-09T12:46:32Z"
     },
     {
       "id": "adzuna-5994802867",
@@ -260,18 +272,6 @@
       "posted_at": "2026-12-08T22:16:12Z"
     },
     {
-      "id": "greenhouse-okta-7626222",
-      "title": "AP & Expenses Projects Analyst",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-12-08T12:13:40-05:00"
-    },
-    {
       "id": "greenhouse-stripe-8352485",
       "title": "Operations Associate, Financial Crimes (AML Investigations)",
       "company": "Stripe",
@@ -308,19 +308,6 @@
         "intern"
       ],
       "posted_at": "2026-12-04T22:14:36Z"
-    },
-    {
-      "id": "adzuna-5989222520",
-      "title": "Associate Product Analyst",
-      "company": "Eaton",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5989222520?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-04T12:42:09Z"
     },
     {
       "id": "adzuna-5988299931",
@@ -513,6 +500,19 @@
       "posted_at": "2026-11-22T22:37:21Z"
     },
     {
+      "id": "adzuna-5975006965",
+      "title": "Associate Analyst - TAX - National - TAX - Indirect Tax - Core - Mumbai",
+      "company": "EY",
+      "location": "Mumbai, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5975006965?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-11-22T18:19:05Z"
+    },
+    {
       "id": "adzuna-5971865515",
       "title": "Associate Financial Analyst",
       "company": "Maersk",
@@ -524,19 +524,6 @@
         "analyst"
       ],
       "posted_at": "2026-11-19T22:23:06Z"
-    },
-    {
-      "id": "greenhouse-stripe-8364868",
-      "title": "Finance and Strategy Data Analyst",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8364868",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst",
-        "data"
-      ],
-      "posted_at": "2026-11-19T12:10:23-05:00"
     },
     {
       "id": "greenhouse-stripe-8324207",
@@ -599,19 +586,6 @@
         "sales"
       ],
       "posted_at": "2026-11-18T22:15:50Z"
-    },
-    {
-      "id": "adzuna-5967001803",
-      "title": "Associate Analyst - UGC",
-      "company": "Lowe's Home Centers",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5967001803?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-15T22:10:51Z"
     },
     {
       "id": "adzuna-5965393433",
