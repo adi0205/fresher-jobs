@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-13T18:16:17.224Z",
-  "count": 58,
+  "updated_at": "2026-12-14T19:54:36.394Z",
+  "count": 55,
   "sources": {
     "manual": 5,
     "greenhouse": 15,
     "lever": 0,
-    "adzuna": 83
+    "adzuna": 80
   },
   "jobs": [
+    {
+      "id": "greenhouse-stripe-5423044",
+      "title": "Risk Operations Associate ",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=5423044",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-14T00:03:35-05:00"
+    },
     {
       "id": "adzuna-6002736551",
       "title": "IN_Intern/Trainee",
@@ -20,20 +32,6 @@
         "intern"
       ],
       "posted_at": "2026-12-13T22:38:09Z"
-    },
-    {
-      "id": "adzuna-6002716278",
-      "title": "Technology Analyst Trainee (Apprentice)",
-      "company": "Fiserv",
-      "location": "Noida, Ghaziabad",
-      "apply_url": "https://www.adzuna.in/details/6002716278?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "apprenticeship",
-        "trainee",
-        "analyst"
-      ],
-      "posted_at": "2026-12-13T22:21:46Z"
     },
     {
       "id": "adzuna-6002709556",
@@ -263,18 +261,6 @@
       "posted_at": "2026-12-09T22:20:08Z"
     },
     {
-      "id": "adzuna-5995668834",
-      "title": "Claims Representative Associate",
-      "company": "UnitedHealth Group",
-      "location": "Gurgaon, Haryana",
-      "apply_url": "https://www.adzuna.in/details/5995668834?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-12-09T12:46:53Z"
-    },
-    {
       "id": "adzuna-5994802867",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -297,18 +283,6 @@
         "intern"
       ],
       "posted_at": "2026-12-08T22:25:44Z"
-    },
-    {
-      "id": "greenhouse-stripe-8352485",
-      "title": "Operations Associate, Financial Crimes (AML Investigations)",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8352485",
-      "source": "Greenhouse",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-12-07T00:56:25-05:00"
     },
     {
       "id": "greenhouse-stripe-8130876",
@@ -348,19 +322,6 @@
         "analyst"
       ],
       "posted_at": "2026-12-04T22:14:09Z"
-    },
-    {
-      "id": "adzuna-5989222520",
-      "title": "Associate Product Analyst",
-      "company": "Eaton",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5989222520?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-04T12:42:09Z"
     },
     {
       "id": "adzuna-5987458926",
