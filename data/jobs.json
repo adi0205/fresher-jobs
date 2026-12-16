@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-15T23:40:22.724Z",
-  "count": 52,
+  "updated_at": "2026-12-16T14:45:34.525Z",
+  "count": 53,
   "sources": {
     "manual": 5,
-    "greenhouse": 14,
+    "greenhouse": 15,
     "lever": 0,
     "adzuna": 81
   },
   "jobs": [
+    {
+      "id": "greenhouse-stripe-7975698",
+      "title": "Product Support Operations Associate, Weekend Shift",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=7975698",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-16T02:36:50-05:00"
+    },
     {
       "id": "adzuna-6005271948",
       "title": "Technology Analyst Trainee (Apprentice)",
@@ -386,6 +398,20 @@
       "posted_at": "2026-12-09T22:20:08Z"
     },
     {
+      "id": "adzuna-5995668080",
+      "title": "Associate Analyst, Business Systems, Salesforce L2 Support",
+      "company": "Edwards Lifesciences",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/5995668080?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst",
+        "sales"
+      ],
+      "posted_at": "2026-12-09T12:46:00Z"
+    },
+    {
       "id": "adzuna-5994802867",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -421,19 +447,6 @@
         "intern"
       ],
       "posted_at": "2026-12-04T22:14:36Z"
-    },
-    {
-      "id": "adzuna-5987458926",
-      "title": "Associate Purchasing Analyst",
-      "company": "Caterpillar, .",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5987458926?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-03T12:41:01Z"
     },
     {
       "id": "adzuna-5986481814",
