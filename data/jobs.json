@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T14:45:34.525Z",
-  "count": 53,
+  "updated_at": "2026-12-17T10:21:01.720Z",
+  "count": 46,
   "sources": {
     "manual": 5,
     "greenhouse": 15,
     "lever": 0,
-    "adzuna": 81
+    "adzuna": 75
   },
   "jobs": [
     {
@@ -19,20 +19,6 @@
         "associate"
       ],
       "posted_at": "2026-12-16T02:36:50-05:00"
-    },
-    {
-      "id": "adzuna-6005271948",
-      "title": "Technology Analyst Trainee (Apprentice)",
-      "company": "Fiserv",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6005271948?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "apprenticeship",
-        "trainee",
-        "analyst"
-      ],
-      "posted_at": "2026-12-15T22:33:24Z"
     },
     {
       "id": "greenhouse-stripe-8447255",
@@ -193,19 +179,6 @@
       "posted_at": "2026-12-15T17:29:59-05:00"
     },
     {
-      "id": "adzuna-6002736551",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6002736551?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-13T22:38:09Z"
-    },
-    {
       "id": "adzuna-6002709556",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
@@ -295,19 +268,6 @@
         "intern"
       ],
       "posted_at": "2026-12-11T22:15:17Z"
-    },
-    {
-      "id": "adzuna-5999901196",
-      "title": "Associate Analyst– OTC Operations",
-      "company": "Levi Strauss",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999901196?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-11T22:13:01Z"
     },
     {
       "id": "greenhouse-okta-7626222",
@@ -424,31 +384,6 @@
       "posted_at": "2026-12-08T22:27:56Z"
     },
     {
-      "id": "adzuna-5994801486",
-      "title": "In_Intern",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5994801486?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-08T22:25:44Z"
-    },
-    {
-      "id": "adzuna-5989793397",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5989793397?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-04T22:14:36Z"
-    },
-    {
       "id": "adzuna-5986481814",
       "title": "Acceleration Center - Tax Pathways Program - Intern - 2027",
       "company": "PricewaterhouseCoopers",
@@ -459,19 +394,6 @@
         "intern"
       ],
       "posted_at": "2026-12-02T22:29:33Z"
-    },
-    {
-      "id": "adzuna-5986477307",
-      "title": "Associate Purchasing Analyst",
-      "company": "Caterpillar",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5986477307?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-02T22:21:34Z"
     },
     {
       "id": "adzuna-5986470065",
@@ -485,19 +407,6 @@
         "consulting"
       ],
       "posted_at": "2026-12-02T22:14:02Z"
-    },
-    {
-      "id": "adzuna-5984929386",
-      "title": "Associate Analyst - R2R",
-      "company": "Novo Nordisk",
-      "location": "Bangalore, Karnataka",
-      "apply_url": "https://www.adzuna.in/details/5984929386?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-01T22:51:18Z"
     },
     {
       "id": "adzuna-5978650662",
