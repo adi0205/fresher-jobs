@@ -1,40 +1,129 @@
 {
-  "updated_at": "2026-12-18T09:57:45.180Z",
-  "count": 48,
+  "updated_at": "2026-12-19T09:33:06.806Z",
+  "count": 47,
   "sources": {
     "manual": 5,
-    "greenhouse": 15,
+    "greenhouse": 14,
     "lever": 0,
-    "adzuna": 72
+    "adzuna": 70
   },
   "jobs": [
     {
-      "id": "adzuna-6009336515",
+      "id": "adzuna-6009978668",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "Ahmedabad, Gujarat",
+      "apply_url": "https://www.adzuna.in/details/6009978668?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:36:50Z"
+    },
+    {
+      "id": "adzuna-6009977543",
       "title": "Technology Analyst Trainee (Apprentice)",
       "company": "Fiserv",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/6009336515?utm_medium=api&utm_source=3e209453",
+      "location": "Noida, Ghaziabad",
+      "apply_url": "https://www.adzuna.in/details/6009977543?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "apprenticeship",
         "trainee",
         "analyst"
       ],
-      "posted_at": "2026-12-18T12:50:26Z"
+      "posted_at": "2026-12-18T22:36:13Z"
     },
     {
-      "id": "adzuna-6008606208",
+      "id": "adzuna-6009974157",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6009974157?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:32:03Z"
+    },
+    {
+      "id": "adzuna-6009967560",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6009967560?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:25:21Z"
+    },
+    {
+      "id": "adzuna-6009961581",
       "title": "Technology Analyst Trainee (Apprentice)",
       "company": "Fiserv",
       "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6008606208?utm_medium=api&utm_source=3e209453",
+      "apply_url": "https://www.adzuna.in/details/6009961581?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "apprenticeship",
         "trainee",
         "analyst"
       ],
-      "posted_at": "2026-12-17T22:28:16Z"
+      "posted_at": "2026-12-18T22:21:41Z"
+    },
+    {
+      "id": "adzuna-6009958365",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6009958365?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:19:57Z"
+    },
+    {
+      "id": "adzuna-6009950764",
+      "title": "Intern/ Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6009950764?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:15:32Z"
+    },
+    {
+      "id": "adzuna-6009945399",
+      "title": "IN-Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6009945399?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-18T22:13:34Z"
+    },
+    {
+      "id": "greenhouse-stripe-8102597",
+      "title": "Operations Associate, Financial Crimes EDD/PEP",
+      "company": "Stripe",
+      "location": "Bangalore ",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8102597",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-18T09:42:56-05:00"
     },
     {
       "id": "adzuna-6008603000",
@@ -147,18 +236,6 @@
       "posted_at": "2026-12-15T17:30:26-05:00"
     },
     {
-      "id": "greenhouse-stripe-8247127",
-      "title": "AR Analyst",
-      "company": "Stripe",
-      "location": "Bangalore",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8247127",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-12-15T17:30:25-05:00"
-    },
-    {
       "id": "greenhouse-stripe-8247120",
       "title": "Monetization Operations Analyst",
       "company": "Stripe",
@@ -208,18 +285,6 @@
       "posted_at": "2026-12-15T17:30:15-05:00"
     },
     {
-      "id": "greenhouse-stripe-5423044",
-      "title": "Risk Operations Associate ",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=5423044",
-      "source": "Greenhouse",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-12-15T17:29:59-05:00"
-    },
-    {
       "id": "adzuna-6002709556",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
@@ -231,84 +296,6 @@
         "intern"
       ],
       "posted_at": "2026-12-13T22:14:38Z"
-    },
-    {
-      "id": "adzuna-5999938700",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5999938700?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-11T22:29:49Z"
-    },
-    {
-      "id": "adzuna-5999925585",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999925585?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-11T22:22:48Z"
-    },
-    {
-      "id": "adzuna-5999924158",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999924158?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-11T22:22:30Z"
-    },
-    {
-      "id": "adzuna-5999917349",
-      "title": "Associate Data Analyst",
-      "company": "Gartner",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999917349?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-11T22:20:20Z"
-    },
-    {
-      "id": "adzuna-5999906049",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999906049?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-11T22:15:30Z"
-    },
-    {
-      "id": "adzuna-5999905493",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999905493?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-11T22:15:17Z"
     },
     {
       "id": "greenhouse-okta-7626222",
