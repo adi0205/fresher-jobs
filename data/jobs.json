@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T10:39:23.088Z",
-  "count": 43,
+  "updated_at": "2026-12-23T10:41:52.177Z",
+  "count": 42,
   "sources": {
     "manual": 5,
     "greenhouse": 13,
@@ -8,6 +8,33 @@
     "adzuna": 68
   },
   "jobs": [
+    {
+      "id": "adzuna-6017140132",
+      "title": "Sales Compensation Associate Analyst",
+      "company": "Salesforce",
+      "location": "Hyderabad, Telangana",
+      "apply_url": "https://www.adzuna.in/details/6017140132?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst",
+        "sales"
+      ],
+      "posted_at": "2026-12-22T18:35:48Z"
+    },
+    {
+      "id": "adzuna-6017138129",
+      "title": "Associate Analyst - TAX - AMI - TAX - Indirect Tax - Core - Kolkata",
+      "company": "EY",
+      "location": "Kolkata, West Bengal",
+      "apply_url": "https://www.adzuna.in/details/6017138129?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2026-12-22T18:34:52Z"
+    },
     {
       "id": "adzuna-6011422182",
       "title": "IND-Associate Analyst Supply Chain",
@@ -134,20 +161,6 @@
         "intern"
       ],
       "posted_at": "2026-12-17T22:32:51Z"
-    },
-    {
-      "id": "adzuna-6008606208",
-      "title": "Technology Analyst Trainee (Apprentice)",
-      "company": "Fiserv",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6008606208?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "apprenticeship",
-        "trainee",
-        "analyst"
-      ],
-      "posted_at": "2026-12-17T22:28:16Z"
     },
     {
       "id": "greenhouse-stripe-7975698",
@@ -461,19 +474,6 @@
       "posted_at": "2026-11-22T22:37:21Z"
     },
     {
-      "id": "adzuna-5975006965",
-      "title": "Associate Analyst - TAX - National - TAX - Indirect Tax - Core - Mumbai",
-      "company": "EY",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5975006965?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-22T18:19:05Z"
-    },
-    {
       "id": "adzuna-5971865515",
       "title": "Associate Financial Analyst",
       "company": "Maersk",
@@ -525,19 +525,6 @@
         "analyst"
       ],
       "posted_at": "2026-11-14T12:31:32Z"
-    },
-    {
-      "id": "adzuna-5950708421",
-      "title": "Technology Consulting – Intern – 2027",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5950708421?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern",
-        "consulting"
-      ],
-      "posted_at": "2026-11-02T21:19:19Z"
     },
     {
       "id": "adzuna-5945165165",
