@@ -1,25 +1,51 @@
 {
-  "updated_at": "2026-12-25T10:58:26.159Z",
-  "count": 44,
+  "updated_at": "2026-12-26T10:30:01.032Z",
+  "count": 46,
   "sources": {
     "manual": 5,
     "greenhouse": 13,
     "lever": 0,
-    "adzuna": 69
+    "adzuna": 71
   },
   "jobs": [
     {
-      "id": "adzuna-6020014557",
+      "id": "adzuna-6020990378",
       "title": "IN_Intern/Trainee",
       "company": "PricewaterhouseCoopers",
       "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6020014557?utm_medium=api&utm_source=3e209453",
+      "apply_url": "https://www.adzuna.in/details/6020990378?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
         "trainee",
         "intern"
       ],
-      "posted_at": "2026-12-24T22:19:03Z"
+      "posted_at": "2026-12-25T22:42:51Z"
+    },
+    {
+      "id": "adzuna-6020983295",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6020983295?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-25T22:38:28Z"
+    },
+    {
+      "id": "adzuna-6020968719",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6020968719?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-25T22:25:13Z"
     },
     {
       "id": "adzuna-6018609690",
@@ -527,7 +553,7 @@
     },
     {
       "id": "adzuna-5970535837",
-      "title": "Sales Compensation Associate Analyst",
+      "title": "Sales Compensation Associate Analyst AI",
       "company": "Salesforce",
       "location": "Hyderabad, Telangana",
       "apply_url": "https://www.adzuna.in/details/5970535837?utm_medium=api&utm_source=3e209453",
