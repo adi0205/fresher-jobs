@@ -1,13 +1,117 @@
 {
-  "updated_at": "2026-12-26T10:30:01.032Z",
-  "count": 46,
+  "updated_at": "2026-12-27T10:38:40.792Z",
+  "count": 43,
   "sources": {
     "manual": 5,
     "greenhouse": 13,
     "lever": 0,
-    "adzuna": 71
+    "adzuna": 68
   },
   "jobs": [
+    {
+      "id": "adzuna-6021983265",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021983265?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:35:00Z"
+    },
+    {
+      "id": "adzuna-6021982308",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021982308?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:34:26Z"
+    },
+    {
+      "id": "adzuna-6021977794",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021977794?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:31:41Z"
+    },
+    {
+      "id": "adzuna-6021961647",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021961647?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:26:14Z"
+    },
+    {
+      "id": "adzuna-6021960698",
+      "title": "In_Intern",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021960698?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:25:10Z"
+    },
+    {
+      "id": "adzuna-6021957156",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021957156?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:21:21Z"
+    },
+    {
+      "id": "adzuna-6021954219",
+      "title": "IN_Intern/Trainee",
+      "company": "PricewaterhouseCoopers",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6021954219?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "trainee",
+        "intern"
+      ],
+      "posted_at": "2026-12-26T22:16:59Z"
+    },
+    {
+      "id": "adzuna-6021836194",
+      "title": "Sales Compensation Associate Analyst AI",
+      "company": "SalesForce-ad",
+      "location": "Hyderabad, Telangana",
+      "apply_url": "https://www.adzuna.in/details/6021836194?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst",
+        "sales"
+      ],
+      "posted_at": "2026-12-26T18:27:09Z"
+    },
     {
       "id": "adzuna-6020990378",
       "title": "IN_Intern/Trainee",
@@ -101,19 +205,6 @@
       "posted_at": "2026-12-19T22:34:24Z"
     },
     {
-      "id": "adzuna-6011405894",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6011405894?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-19T22:20:14Z"
-    },
-    {
       "id": "adzuna-6010763963",
       "title": "Associate Analyst - Indirect Taxation",
       "company": "Eaton",
@@ -127,70 +218,6 @@
       "posted_at": "2026-12-19T12:49:01Z"
     },
     {
-      "id": "adzuna-6009978668",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "Ahmedabad, Gujarat",
-      "apply_url": "https://www.adzuna.in/details/6009978668?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-18T22:36:50Z"
-    },
-    {
-      "id": "adzuna-6009967560",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6009967560?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-18T22:25:21Z"
-    },
-    {
-      "id": "adzuna-6009958365",
-      "title": "In_Intern",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6009958365?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-18T22:19:57Z"
-    },
-    {
-      "id": "adzuna-6009950764",
-      "title": "Intern/ Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6009950764?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-18T22:15:32Z"
-    },
-    {
-      "id": "adzuna-6009945399",
-      "title": "IN-Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6009945399?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-18T22:13:34Z"
-    },
-    {
       "id": "greenhouse-stripe-8102597",
       "title": "Operations Associate, Financial Crimes EDD/PEP",
       "company": "Stripe",
@@ -201,18 +228,6 @@
         "associate"
       ],
       "posted_at": "2026-12-18T09:42:56-05:00"
-    },
-    {
-      "id": "adzuna-6008610534",
-      "title": "Intern",
-      "company": "Shell",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6008610534?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-17T22:32:51Z"
     },
     {
       "id": "greenhouse-stripe-7975698",
@@ -361,19 +376,6 @@
       "posted_at": "2026-12-13T22:14:38Z"
     },
     {
-      "id": "adzuna-5999917349",
-      "title": "Associate Data Analyst",
-      "company": "Gartner",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5999917349?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-12-11T22:20:20Z"
-    },
-    {
       "id": "greenhouse-okta-7626222",
       "title": "AP & Expenses Projects Analyst",
       "company": "Okta",
@@ -410,19 +412,6 @@
       "posted_at": "2026-12-10T22:24:22Z"
     },
     {
-      "id": "adzuna-5998116755",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5998116755?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-10T22:21:04Z"
-    },
-    {
       "id": "adzuna-5996265282",
       "title": "Associate Analyst, Business Systems, Salesforce L2 Support",
       "company": "Edwards Lifesciences",
@@ -435,18 +424,6 @@
         "sales"
       ],
       "posted_at": "2026-12-09T22:24:43Z"
-    },
-    {
-      "id": "adzuna-5996260102",
-      "title": "In_Intern",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5996260102?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-09T22:20:08Z"
     },
     {
       "id": "adzuna-5995668834",
@@ -473,18 +450,6 @@
         "sales"
       ],
       "posted_at": "2026-12-09T12:46:00Z"
-    },
-    {
-      "id": "adzuna-5994802867",
-      "title": "In_Intern",
-      "company": "PricewaterhouseCoopers",
-      "location": "Pune, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5994802867?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-08T22:27:56Z"
     },
     {
       "id": "adzuna-5986470065",
