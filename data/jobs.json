@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-27T10:38:40.792Z",
-  "count": 43,
+  "updated_at": "2026-12-28T12:11:06.416Z",
+  "count": 40,
   "sources": {
     "manual": 5,
     "greenhouse": 13,
     "lever": 0,
-    "adzuna": 68
+    "adzuna": 66
   },
   "jobs": [
+    {
+      "id": "greenhouse-stripe-8158943",
+      "title": "Fraud Operations Associate SDC",
+      "company": "Stripe",
+      "location": "Bengaluru",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8158943",
+      "source": "Greenhouse",
+      "tags": [
+        "associate"
+      ],
+      "posted_at": "2026-12-27T09:52:20-05:00"
+    },
     {
       "id": "adzuna-6021983265",
       "title": "IN_Intern/Trainee",
@@ -48,19 +60,6 @@
       "posted_at": "2026-12-26T22:31:41Z"
     },
     {
-      "id": "adzuna-6021961647",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6021961647?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-26T22:26:14Z"
-    },
-    {
       "id": "adzuna-6021960698",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -84,19 +83,6 @@
         "intern"
       ],
       "posted_at": "2026-12-26T22:21:21Z"
-    },
-    {
-      "id": "adzuna-6021954219",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6021954219?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-26T22:16:59Z"
     },
     {
       "id": "adzuna-6021836194",
@@ -276,18 +262,6 @@
         "associate"
       ],
       "posted_at": "2026-12-15T17:30:36-05:00"
-    },
-    {
-      "id": "greenhouse-stripe-8411217",
-      "title": "Accounts Payable Analyst",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8411217",
-      "source": "Greenhouse",
-      "tags": [
-        "analyst"
-      ],
-      "posted_at": "2026-12-15T17:30:34-05:00"
     },
     {
       "id": "greenhouse-stripe-8401662",
@@ -542,19 +516,6 @@
         "analyst"
       ],
       "posted_at": "2026-11-14T12:31:32Z"
-    },
-    {
-      "id": "adzuna-5945165165",
-      "title": "Associate Analyst,Accounting & Reporting",
-      "company": "Colgate-Palmolive Company",
-      "location": "Mumbai, Maharashtra",
-      "apply_url": "https://www.adzuna.in/details/5945165165?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-10-29T08:12:56Z"
     }
   ]
 }
