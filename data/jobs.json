@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T12:11:06.416Z",
+  "updated_at": "2026-12-29T11:29:50.698Z",
   "count": 40,
   "sources": {
     "manual": 5,
     "greenhouse": 13,
     "lever": 0,
-    "adzuna": 66
+    "adzuna": 65
   },
   "jobs": [
     {
