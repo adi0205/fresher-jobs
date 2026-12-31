@@ -1,25 +1,13 @@
 {
-  "updated_at": "2026-12-30T11:07:34.374Z",
-  "count": 40,
+  "updated_at": "2026-12-31T11:26:50.525Z",
+  "count": 38,
   "sources": {
     "manual": 5,
-    "greenhouse": 13,
+    "greenhouse": 12,
     "lever": 0,
-    "adzuna": 65
+    "adzuna": 64
   },
   "jobs": [
-    {
-      "id": "greenhouse-stripe-8158943",
-      "title": "Fraud Operations Associate SDC",
-      "company": "Stripe",
-      "location": "Bengaluru",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8158943",
-      "source": "Greenhouse",
-      "tags": [
-        "associate"
-      ],
-      "posted_at": "2026-12-27T09:52:20-05:00"
-    },
     {
       "id": "adzuna-6021983265",
       "title": "IN_Intern/Trainee",
@@ -32,19 +20,6 @@
         "intern"
       ],
       "posted_at": "2026-12-26T22:35:00Z"
-    },
-    {
-      "id": "adzuna-6021982308",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6021982308?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "trainee",
-        "intern"
-      ],
-      "posted_at": "2026-12-26T22:34:26Z"
     },
     {
       "id": "adzuna-6021977794",
