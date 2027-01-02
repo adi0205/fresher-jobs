@@ -1,13 +1,26 @@
 {
-  "updated_at": "2027-01-01T11:41:29.415Z",
+  "updated_at": "2027-01-02T10:43:16.073Z",
   "count": 39,
   "sources": {
     "manual": 5,
     "greenhouse": 12,
     "lever": 0,
-    "adzuna": 64
+    "adzuna": 65
   },
   "jobs": [
+    {
+      "id": "adzuna-6027405390",
+      "title": "Associate Analyst",
+      "company": "Eaton",
+      "location": "Pune, Maharashtra",
+      "apply_url": "https://www.adzuna.in/details/6027405390?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "associate",
+        "analyst"
+      ],
+      "posted_at": "2027-01-01T12:54:35Z"
+    },
     {
       "id": "adzuna-6026248019",
       "title": "Associate Analyst, Travel & Expense",
@@ -20,6 +33,18 @@
         "analyst"
       ],
       "posted_at": "2026-12-31T12:56:53Z"
+    },
+    {
+      "id": "adzuna-6025783761",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6025783761?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-30T22:18:27Z"
     },
     {
       "id": "adzuna-6021983265",
@@ -98,6 +123,18 @@
         "analyst"
       ],
       "posted_at": "2026-12-23T22:42:12Z"
+    },
+    {
+      "id": "adzuna-6018608241",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6018608241?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-23T22:40:40Z"
     },
     {
       "id": "adzuna-6017140132",
@@ -286,17 +323,28 @@
       "posted_at": "2026-12-15T17:30:15-05:00"
     },
     {
-      "id": "adzuna-6002709556",
-      "title": "IN_Intern/Trainee",
-      "company": "PricewaterhouseCoopers",
+      "id": "adzuna-6002735304",
+      "title": "Interns",
+      "company": "Genpact",
       "location": "India",
-      "apply_url": "https://www.adzuna.in/details/6002709556?utm_medium=api&utm_source=3e209453",
+      "apply_url": "https://www.adzuna.in/details/6002735304?utm_medium=api&utm_source=3e209453",
       "source": "Adzuna",
       "tags": [
-        "trainee",
         "intern"
       ],
-      "posted_at": "2026-12-13T22:14:38Z"
+      "posted_at": "2026-12-13T22:36:54Z"
+    },
+    {
+      "id": "adzuna-6001430898",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/6001430898?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-12T22:11:37Z"
     },
     {
       "id": "greenhouse-okta-7626222",
@@ -311,18 +359,6 @@
       "posted_at": "2026-12-11T12:37:26-05:00"
     },
     {
-      "id": "adzuna-5998142991",
-      "title": "In_Intern",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5998142991?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-12-10T22:29:49Z"
-    },
-    {
       "id": "adzuna-5998125919",
       "title": "In_Intern",
       "company": "PricewaterhouseCoopers",
@@ -333,6 +369,18 @@
         "intern"
       ],
       "posted_at": "2026-12-10T22:24:22Z"
+    },
+    {
+      "id": "adzuna-5996267552",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "India",
+      "apply_url": "https://www.adzuna.in/details/5996267552?utm_medium=api&utm_source=3e209453",
+      "source": "Adzuna",
+      "tags": [
+        "intern"
+      ],
+      "posted_at": "2026-12-09T22:27:15Z"
     },
     {
       "id": "adzuna-5996265282",
@@ -414,31 +462,6 @@
       "posted_at": "2026-11-25T12:38:01Z"
     },
     {
-      "id": "adzuna-5975266717",
-      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
-      "company": "PricewaterhouseCoopers",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5975266717?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "associate",
-        "analyst"
-      ],
-      "posted_at": "2026-11-22T22:37:21Z"
-    },
-    {
-      "id": "adzuna-5973112393",
-      "title": "Interns",
-      "company": "Genpact",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5973112393?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-11-20T22:35:43Z"
-    },
-    {
       "id": "adzuna-5971865515",
       "title": "Associate Financial Analyst",
       "company": "Maersk",
@@ -477,30 +500,6 @@
         "analyst"
       ],
       "posted_at": "2026-11-14T12:31:32Z"
-    },
-    {
-      "id": "adzuna-5957254480",
-      "title": "Interns",
-      "company": "Genpact",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5957254480?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-11-07T22:56:59Z"
-    },
-    {
-      "id": "adzuna-5957227932",
-      "title": "Interns",
-      "company": "Genpact",
-      "location": "India",
-      "apply_url": "https://www.adzuna.in/details/5957227932?utm_medium=api&utm_source=3e209453",
-      "source": "Adzuna",
-      "tags": [
-        "intern"
-      ],
-      "posted_at": "2026-11-07T22:34:29Z"
     }
   ]
 }
